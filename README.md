@@ -4,9 +4,9 @@
 
 ## About Me  
 <blockquote style="border-left: 5px solid #00BFFF; color: #C9D1D9; padding-left: 15px;">
-Hi, I'm <b>Kawser</b> — a Software Engineer building production web, mobile, and backend systems.<br><br>
-<b>Current Focus:</b> Mastering high-concurrency backend architecture in <b>Go (Gin, GORM)</b> and <b>Python (FastAPI)</b>, PostgreSQL/Redis optimization, Linux/Docker DevOps, and production <b>Agentic AI & Security</b>.<br>
-<b>2028 Goal:</b> Operating as an <b>AI Systems Architect & Forward Deployed Engineer (FDE)</b> designing distributed, secure, AI-native software for global teams.
+Hi, I'm <b>Kawser</b>, a Software Engineer building reliable, scalable web, mobile, and backend systems.<br><br>
+<b>Current Focus:</b> Distributed backend systems, cloud infrastructure, application security, and production AI engineering.<br>
+<b>2028 Goal:</b> Working as an <b>AI Systems Architect & Forward Deployed Engineer (FDE)</b> solving complex engineering problems for global teams.
 </blockquote>
 
 ## Skills Overview  
